@@ -40,6 +40,7 @@
     "drizzle-kit": "^0.31.10",
     "esbuild": "^0.28.0",
     "oxlint": "^1.88.0",
+    "prettier": "3.9.6",
     "pkg": "^5.8.1",
     "typescript": "^7.0.2",
     "zod-to-json-schema": "^3.25.2"
@@ -141,6 +142,9 @@
     "test": "bun test --isolate",
     "lint": "oxlint --deny no-debugger --deny no-unreachable --deny no-constant-condition --quiet .",
     "typecheck": "tsc --noEmit",
+    "check": "tsc --noEmit",
+    "fmt": "prettier --write .",
+    "fmt:check": "prettier --check .",
     "bench": "bun benchmark/index.ts",
     "bench:retrieval": "bun benchmark/runners/retrieval.ts",
     "bench:rag": "bun benchmark/runners/rag.ts",
