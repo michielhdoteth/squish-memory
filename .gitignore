@@ -70,6 +70,7 @@ coverage/
 
 # Temporary files
 tmp/
+!tests/core/sessions/fixtures/gemini/tmp/
 temp/
 *.tmp
 

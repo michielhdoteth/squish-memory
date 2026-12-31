@@ -1,0 +1,32 @@
+{
+  "sessionId": "gemini-fix-001",
+  "projectHash": "2222222222222222222222222222222222222222222222222222222222222222",
+  "startTime": "2026-01-05T10:00:00.000Z",
+  "lastUpdated": "2026-01-05T10:20:00.000Z",
+  "messages": [
+    {
+      "id": "m1",
+      "timestamp": "2026-01-05T10:00:00.000Z",
+      "type": "user",
+      "content": "Why is the vector search recall dropping after the reindex?"
+    },
+    {
+      "id": "m2",
+      "timestamp": "2026-01-05T10:02:00.000Z",
+      "type": "gemini",
+      "content": "Hypothesis: the embedding model changed between the old and new index, so vectors are not comparable."
+    },
+    {
+      "id": "m3",
+      "timestamp": "2026-01-05T10:10:00.000Z",
+      "type": "system-notice",
+      "content": "internal system chatter that must be ignored"
+    },
+    {
+      "id": "m4",
+      "timestamp": "2026-01-05T10:19:59.000Z",
+      "type": "gemini",
+      "content": "Pinning the embedding model id in config and rebuilding the index should fix the recall regression."
+    }
+  ]
+}
